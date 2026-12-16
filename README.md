@@ -25,6 +25,7 @@ Agentes de atención al cliente con IA para inmobiliarias y concesionarias, con 
 
 | Proyecto | Descripción | Tecnologías |
 |---|---|---|
+| [Asistente inmobiliario con IA](https://github.com/Amarilla22/asistente-inmobiliario-ia) | Bot de atención para inmobiliarias por WhatsApp y chat web: busca en el catálogo, calcula costos de alquiler y deriva a un asesor. Incluye panel del cliente con login y segundo factor, y banco de pruebas. | n8n, Gemini, Node.js, Express, Redis, Docker |
 | [Club Deportivo](https://github.com/Amarilla22/Base-de-Datos--Club-Deportivo) | Base de datos de un club: socios, actividades, facturación y cobros, importación desde Excel y CSV, reportes, roles y casos de prueba. Trabajo grupal de la facultad. | SQL Server, T-SQL |
 | [Caravana del Desierto](https://github.com/Elian-Dotta/Trabajo-Practico-Caravana-del-Desierto---AyED) | Juego por turnos en consola, con listas enlazadas, colas, árbol binario de búsqueda y archivos binarios indexados. Trabajo grupal de la facultad. | C |
 | [Tienda React](https://github.com/Amarilla22/tienda-react-firebase) | Tienda online de componentes de PC con catálogo, carrito y órdenes en Firestore. | React, React Router, Firebase |
@@ -46,4 +47,4 @@ I'm looking for a QA role (manual or automation) or an AI automation role, remot
 - **QA Tester at ProContacto** (Jul 2025 to Jul 2026): functional and regression testing of CRM systems, manual and automated with Cypress. Test case design and documentation based on functional requirements. Jira, Postman, Scrum.
 - **Founder and developer at [AXYNT](https://axynt.dev)** (Feb 2026 to present): AI customer service agents for real estate agencies and car dealerships, built with Node.js, n8n and LLM APIs. I handle development, integrations, deployment and client relations.
 
-My projects are listed in the table above.
+Featured project: [AI real estate assistant](https://github.com/Amarilla22/asistente-inmobiliario-ia), a WhatsApp and web chat agent built with n8n, Gemini, Node.js, Redis and Docker. The rest of my projects are listed in the table above.
